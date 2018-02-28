@@ -11,3 +11,42 @@
   ![Sign Up and LogIn Page](https://github.com/mi-ruan/Korra/blob/master/wiki/login_page.PNG)
 
 
+## Main Page
+  * MainPageContainer
+    * QuestionIndex
+    * QuestionItem
+      * AnswerItem(child of question item)
+  * Navbar at top absolute position
+  * main content container in the center with infinite scroll
+  * topic/tags sidebar on the left side absolute position 
+  * improvement feed sidebar on the right side absolute position
+
+## Write Answers Page
+  * AnswerPageContainer
+    * QuestionItem 
+  * same navbar at top 
+  * questions sidebar container on left absolute position
+  * answers container in center with infinite scroll 
+
+## Profile Page
+  * ProfilePageContainer 
+    * AnswerIndex(users answers)
+    * AnswerItem
+  * navbar at top 
+  * photo profile and name container 
+  * feed sidebar on left
+  * credentials and highlights on right sidebar
+
+## Question Page 
+  * QuestionPageContainer
+    * QuestionItem
+      * AnswerItem(child of question item)
+  
+## Question Search 
+  * QuestionSearchIndexContainer
+    * QuestionSearchIndex
+      * QuestionSearchIndexItem
+
+
+
+
