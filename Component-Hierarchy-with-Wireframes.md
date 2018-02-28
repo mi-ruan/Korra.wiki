@@ -8,7 +8,6 @@
   * Improvement Feed(optional)
 
 ## Sign Up and Login Page
-  ![Sign Up and Login Page](https://imgur.com/KNB6SiD)
-
+  ![Sign Up and LogIn Page](https://github.com/mi-ruan/Korra/blob/master/wiki/login_page.PNG)
 
 
