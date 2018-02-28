@@ -20,6 +20,7 @@
   * main content container in the center with infinite scroll
   * topic/tags sidebar on the left side absolute position 
   * improvement feed sidebar on the right side absolute position
+![Main Page](https://github.com/mi-ruan/Korra/blob/master/wiki/main_page.PNG)
 
 ## Write Answers Page
   * AnswerPageContainer
@@ -27,6 +28,7 @@
   * same navbar at top 
   * questions sidebar container on left absolute position
   * answers container in center with infinite scroll 
+![Answer Page](https://github.com/mi-ruan/Korra/blob/master/wiki/answer_page.PNG)
 
 ## Profile Page
   * ProfilePageContainer 
@@ -36,17 +38,19 @@
   * photo profile and name container 
   * feed sidebar on left
   * credentials and highlights on right sidebar
+![Profile Page](https://github.com/mi-ruan/Korra/blob/master/wiki/profile_page.PNG)
 
 ## Question Page 
   * QuestionPageContainer
     * QuestionItem
       * AnswerItem(child of question item)
-  
+![Question Page](https://github.com/mi-ruan/Korra/blob/master/wiki/question_page.PNG)  
+
 ## Question Search 
   * QuestionSearchIndexContainer
     * QuestionSearchIndex
       * QuestionSearchIndexItem
-
+![Question Search Dropdown](https://github.com/mi-ruan/Korra/blob/master/wiki/question_search.PNG)
 
 
 
