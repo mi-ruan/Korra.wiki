@@ -80,7 +80,7 @@
         tag: 'history'
       }
     },
-    qutopics(jointable for topics and questions): {
+    Taggings(jointable for topics and questions): {
       1: {
         topic_id: 1,
         question_id: 2,
