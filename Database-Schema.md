@@ -1,6 +1,17 @@
 # Database Schema
 
 ### 1. _Users_
+|  column name  | date type   | detail                   |
+| ------------- |-------------| -------------------------|
+|     id        | integer     | not null, primary key    |
+|     username  | string      | not null, unique, indexed|
+| profile_img   | string      | not null                 |
+|password_digest| string      | not null                 |
+|session_token  | string      | not null, unique, indexed|
+| created_at    | datetime    | not null                 |
+| updated_at    | datetime    | not null                 | 
+
+
   * has_many questions 
   * has_many answers 
   * has_many known_topics 
