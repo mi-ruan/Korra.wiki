@@ -21,7 +21,7 @@
 ### 4. _Topics_
   * has_many questions
 
-### 5. _JoinTable for Questions to Topics(Qutopic)_ 
+### 5. _JoinTable for Questions to Topics(Taggings)_ 
   * belongs_to question 
   * belongs_to topic
 
