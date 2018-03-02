@@ -33,6 +33,11 @@
 * `DELETE /api/reply/:id` - delete a reply
 
 ## Frontend Routes 
-* 
-
+* `/signup`
+* `/login`
+* `/main` - homepage, with questions and answers
+* `/answer` -questions index page
+* `/questions/:question_id` - question show with answers to question
+* `/topics/:topic_id` - topic show with questions of that topic
+* `/profile/:user_id` - user show page 
 
