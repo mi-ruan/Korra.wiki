@@ -30,6 +30,12 @@
   * answers container in center with infinite scroll 
 ![Answer Page](https://github.com/mi-ruan/Korra/blob/master/wiki/answer_page.PNG)
 
+## Topic Questions Page
+  * TopicPageContainer
+    *QuestionItem
+  * same layout as main page
+
+
 ## Profile Page
   * ProfilePageContainer 
     * AnswerIndex(users answers)
