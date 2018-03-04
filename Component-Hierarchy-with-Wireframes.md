@@ -42,6 +42,12 @@
   * same layout as main page
 ![Topic Page](https://github.com/mi-ruan/Korra/blob/master/wiki/topic_page.PNG)
 
+## Question Search 
+  * QuestionSearchIndexContainer
+    * QuestionSearchIndex
+      * QuestionSearchIndexItem
+![Question Search Dropdown](https://github.com/mi-ruan/Korra/blob/master/wiki/question_search.PNG)
+
 ## Profile Page
   * ProfilePageContainer 
     * AnswerIndex(users answers)
@@ -49,14 +55,11 @@
   * navbar at top 
   * photo profile and name container 
   * feed sidebar on left
+    * links question index
+    * links to topics
   * credentials and highlights on right sidebar
 ![Profile Page](https://github.com/mi-ruan/Korra/blob/master/wiki/profile_page.PNG)
 
-## Question Search 
-  * QuestionSearchIndexContainer
-    * QuestionSearchIndex
-      * QuestionSearchIndexItem
-![Question Search Dropdown](https://github.com/mi-ruan/Korra/blob/master/wiki/question_search.PNG)
 
 
 
