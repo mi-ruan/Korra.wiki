@@ -32,7 +32,7 @@
 
 ## Topic Questions Page
   * TopicPageContainer
-    *QuestionItem
+    * QuestionItem
   * same layout as main page
 ![Topic Page](https://github.com/mi-ruan/Korra/blob/master/wiki/topic_page.PNG)
 
