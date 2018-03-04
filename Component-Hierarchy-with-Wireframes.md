@@ -50,13 +50,15 @@
 
 ## Profile Page
   * ProfilePageContainer 
-    * AnswerIndex(users answers)
-    * AnswerItem
+    * Feed Container 
+      * AnswerIndex(users answers)
+      * AnswerItem
   * navbar at top 
   * photo profile and name container 
   * feed sidebar on left
-    * links question index
-    * links to topics
+    * links to user's answers index (default)
+    * links to update feed container with question's index
+    * links to update feed container with topic's index
   * credentials and highlights on right sidebar
 ![Profile Page](https://github.com/mi-ruan/Korra/blob/master/wiki/profile_page.PNG)
 
