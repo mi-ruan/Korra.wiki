@@ -16,5 +16,5 @@ and receive answers to their questions from fellow users.
   * Users have their own profile page and can see all their questions and answers.
 ### 8. Production README (0.5 days)
 
-Bonus (replies, upvotes, machine learning topic classification)
+Bonus (replies, upvotes, follows, machine learning topic classification)
    
