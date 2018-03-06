@@ -82,28 +82,17 @@
       1: {
         id: 1,
         tag: 'programming',
+        questions: [2, 10, 12]
       },
       2: {
         id: 2,
         tag: 'technology',
+        questions: [2, 10, 20],
       }
       3: {
         id: 3,
-        tag: 'history'
-      }
-    },
-    Taggings(jointable for topics and questions): {
-      1: {
-        topic_id: 1,
-        question_id: 2,
-      },
-      2: {
-        topic_id: 2,
-        question_id: 2,
-      },
-      3: {
-        topic_id: 3,
-        question_id: 3,
+        tag: 'history',
+        questions: [3, 12],
       }
     },
     replies(bonus): {
@@ -118,17 +107,6 @@
         reply: 'They also served as a path for the families to reach the underworld.'
       }
     },
-    Followings(SelfJoinTable)(bonus): {
-      1: {
-        follower_id: 3,
-        followed_id: 6,
-      },
-      2: {
-        follower_id: 1,
-        followed_id: 9,
-      }
-    }
-  },
   ui: {
     modals: ['SearchQuestion', 'AddQuestion'],
     dropdown: ['SearchQuestion'],
@@ -141,7 +119,6 @@
   },
   session: {
     id: 42,
-    username: 'D Adams',
   }
 }
 ```
