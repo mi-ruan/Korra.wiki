@@ -5,7 +5,6 @@
 | ------------- |-------------| -------------------------|
 |     id        | integer     | not null, primary key    |
 |     username  | string      | not null, unique, indexed|
-| profile_img   | string      | not null                 |
 |password_digest| string      | not null                 |
 |session_token  | string      | not null, unique, indexed|
 | created_at    | datetime    | not null                 |
@@ -14,7 +13,6 @@
 
   * has_many questions 
   * has_many answers 
-  * has_many known_topics 
   * has_many followers (bonus)
   * has_many followings (bonus)
   * has_many replies (bonus)
