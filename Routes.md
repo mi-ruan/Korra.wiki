@@ -28,7 +28,7 @@
 * `GET /api/topics` - get relevant topics
 * `GET /api/topic/:id` - return a topic
 * `POST /api/topics` - creates a new topic
-* `DELETE /api/topics/:id - delete a topic
+* `DELETE /api/topics/:id` - delete a topic
 ### `replies` (bonus)
 * `GET /api/replies` - get relevant replies
 * `GET /api/reply/:id` - return a reply
