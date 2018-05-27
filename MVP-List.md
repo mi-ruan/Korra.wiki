@@ -1,5 +1,5 @@
 # **MVP List**
-Korra, a Quora clone, is a question and answer application where users write up questions
+Korra, inspired by Quora, is a question and answer application where users write up questions
 and receive answers to their questions from fellow users.
 
 ### 1. Hosting on Heroku (0.5 days)
